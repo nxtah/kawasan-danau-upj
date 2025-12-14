@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Danau UPJ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+  <header id="navbar-root"></header>
+  <main class="page">
+    <section class="page__intro">
+      <div class="container narrow">
+        <p class="eyebrow">Get in Touch</p>
+        <h1>Kolaborasi untuk ekosistem danau yang berkelanjutan</h1>
+        <p class="lede">Hubungi tim untuk kemitraan riset, program mahasiswa, atau dukungan implementasi.</p>
+      </div>
+    </section>
+
+    <section class="page__section">
+      <div class="container grid two">
+        <div class="text-block contact__info">
+          <h2>Contact</h2>
+          <p>Email: <a href="mailto:hello@danauupj.id">hello@danauupj.id</a></p>
+          <p>Social: <a href="#">LinkedIn</a> · <a href="#">Instagram</a> · <a href="#">YouTube</a></p>
+          <p class="muted">Kampus UPJ, Bintaro — Tangerang Selatan</p>
+          <a class="btn btn--ghost" href="assets/proposal.pdf" target="_blank" rel="noopener">Download Proposal</a>
+        </div>
+        <div class="card contact__form">
+          <h3>Kirim Pesan</h3>
+          <form id="contact-form" novalidate>
+            <label for="name">Nama</label>
+            <input id="name" name="name" type="text" required placeholder="Nama lengkap">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="email@domain.com">
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Tujuan kolaborasi atau pertanyaan"></textarea>
+            <button type="submit" class="btn btn--primary">Kirim</button>
+            <p class="form__note" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__content">
+      <div>
+        <h4>Danau UPJ</h4>
+        <p>Kolaborasi lintas disiplin untuk kawasan danau yang regeneratif.</p>
+      </div>
+      <div class="footer__cta">
+        <a class="btn btn--ghost" href="assets/proposal.pdf" target="_blank" rel="noopener">Download Proposal</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/navbar.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>

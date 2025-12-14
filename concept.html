@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concept &amp; Design | Danau UPJ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/concept.css">
+</head>
+<body>
+  <header id="navbar-root"></header>
+  <main class="page">
+    <section class="page__intro">
+      <div class="container narrow">
+        <p class="eyebrow">Concept &amp; Design</p>
+        <h1>Eco-tourism driven campus waterfront</h1>
+        <p class="lede">Merancang ruang tepi danau yang adaptif, edukatif, dan inklusif—menyatukan arsitektur lanskap, teknologi hijau, dan kurasi pengalaman pengunjung.</p>
+      </div>
+    </section>
+
+    <section class="page__section">
+      <div class="container grid two">
+        <div class="text-block">
+          <h2>Concept Narrative</h2>
+          <p>Desain menekankan konektivitas: jalur pedestrian yang memeluk kontur danau, node aktivitas sebagai titik singgah, serta vegetasi yang meningkatkan biodiversitas. Pengunjung diarahkan melalui alur naratif dari edukasi ke rekreasi, memastikan setiap langkah memiliki nilai interpretasi.</p>
+        </div>
+        <div class="text-block highlight">
+          <h3>Experience Pillars</h3>
+          <ul>
+            <li>Immersive Learning — informasi interpretatif dan eksperimen lapangan.</li>
+            <li>Community Cohesion — ruang komunal fleksibel dan program kolaboratif.</li>
+            <li>Climate Readiness — material permeabel, shading alami, dan manajemen air.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="page__section">
+      <div class="container section__header">
+        <p class="eyebrow">Design Elements</p>
+        <h2>Ruang-ruang kunci dalam masterplan</h2>
+      </div>
+      <div class="container grid cards">
+        <article class="card">
+          <h3>Amphitheater</h3>
+          <p>Tribune terbuka untuk kuliah umum, pertunjukan seni, dan diskusi komunitas dengan pandangan langsung ke danau.</p>
+        </article>
+        <article class="card">
+          <h3>Education Corner</h3>
+          <p>Zona belajar luar ruang dengan panel informatif, sensor lingkungan, dan seating modular untuk praktikum.</p>
+        </article>
+        <article class="card">
+          <h3>Deck</h3>
+          <p>Platform kayu tahan cuaca untuk observasi air, eksperimen kecil, dan momen tenang bersama alam.</p>
+        </article>
+        <article class="card">
+          <h3>Communal Space</h3>
+          <p>Ruang multi-fungsi untuk workshop, pameran, dan interaksi informal antar mahasiswa dan warga.</p>
+        </article>
+        <article class="card">
+          <h3>UMKM Area</h3>
+          <p>Koridor kuliner lokal yang dikurasi, mendukung ekonomi mikro sekaligus menjaga kebersihan dan kenyamanan.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="page__section">
+      <div class="container grid two">
+        <div class="text-block">
+          <h2>Clickable Siteplan</h2>
+          <p>Pratinjau tata letak kawasan. Klik untuk membuka tampilan penuh dan eksplorasi detail zonasi.</p>
+          <button class="btn btn--primary" data-open-modal>Open Siteplan</button>
+        </div>
+        <div class="siteplan-thumb">
+          <img src="assets/images/siteplan.jpg" alt="Siteplan revitalisasi Danau UPJ" loading="lazy" data-open-modal>
+        </div>
+      </div>
+    </section>
+
+    <section class="page__section">
+      <div class="container narrow text-block">
+        <h2>User Flow</h2>
+        <ol class="flow">
+          <li>Arrival &amp; orientation melalui signage hijau.</li>
+          <li>Eksplorasi edukasi di Education Corner.</li>
+          <li>Interaksi sosial di Communal Space dan Amphitheater.</li>
+          <li>Pengalaman kuliner lokal di UMKM Area.</li>
+          <li>Refleksi tenang di Deck menghadap danau.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" data-modal hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-label="Siteplan" tabindex="-1">
+      <button class="modal__close" aria-label="Close" data-close-modal>&times;</button>
+      <img src="assets/images/siteplan.jpg" alt="Siteplan penuh Danau UPJ" loading="lazy">
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__content">
+      <div>
+        <h4>Danau UPJ</h4>
+        <p>Designing for ecology, people, and learning.</p>
+      </div>
+      <div class="footer__cta">
+        <a class="btn btn--ghost" href="assets/proposal.pdf" target="_blank" rel="noopener">Download Proposal</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/navbar.js" defer></script>
+  <script src="js/concept.js" defer></script>
+</body>
+</html>
